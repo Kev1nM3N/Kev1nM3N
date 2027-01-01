@@ -1,5 +1,4 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
-My name is Kevin Mendez
+Hi! My name is Kevin Mendez ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 ====================================================================================================================================
 
 I'm passionate about the intersection of technology, design, and storytelling. I enjoy exploring new ideas, solving problems, and bringing creative visions to life through digital experiences.
@@ -10,7 +9,6 @@ I'm passionate about the intersection of technology, design, and storytelling. I
 - Exploring digital media and visual design.
 - Developing interactive and creative projects.
 - Building skills through hands-on learning and experimentation.
-------------------
 
 ## 🎨 Creative Interests
 
