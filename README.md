@@ -1,7 +1,7 @@
-Hi! My name is Kevin Mendez ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
+Hi! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)
 ====================================================================================================================================
 
-I'm passionate about the intersection of technology, design, and storytelling. I enjoy exploring new ideas, solving problems, and bringing creative visions to life through digital experiences.
+My name is Kevin Mendez. I'm passionate about the intersection of technology, design, and storytelling. I enjoy exploring new ideas, solving problems, and bringing creative visions to life through digital experiences.
 
 ## 🌱 Current Focus
 
